@@ -1,5 +1,17 @@
 [
  {
+  "build": 202612261622,
+  "size": 5359156,
+  "sha256": "3e1bbc06b44eb966a08b680b84bbed96d58092d894a7f617a86fae9209fb8b04",
+  "note": "Chat voice: always the same male voice",
+  "en": [
+   "Chat voice: always the same male voice. It used to change after the first message."
+  ],
+  "id": [
+   "Suara chat: selalu suara cowok yang sama. Sebelumnya berubah setelah pesan pertama."
+  ]
+ },
+ {
   "build": 202612261613,
   "size": 5358726,
   "sha256": "dc88fcd33f074645bbbee8385fc06ba6776f9f0b61b7780ac3a4c793983d370b",
@@ -40,11 +52,5 @@
   "size": 5353144,
   "sha256": "a1fa6f6dc58b4367c476645e29b2f1ff243e2c469378e4502abfbfad3d1ea105",
   "note": "Check for update and older versions in Settings"
- },
- {
-  "build": 202612261421,
-  "size": 5353081,
-  "sha256": "3154214ecb8972e977c915b1b4652325726bdde5b9ce75555ca2ca5f2dffa748",
-  "note": "Update from the main menu, update notice, guide with shortcuts, funny chat voice"
  }
 ]
