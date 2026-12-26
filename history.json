@@ -1,5 +1,21 @@
 [
  {
+  "build": 202612262202,
+  "size": 5359737,
+  "sha256": "eca3c8f6ccb8a4871d62a720e053b7781625c65be29a12ff4fad172cee05afbe",
+  "note": "Attacks played face up now show the card (Tomoe Gozen and others)",
+  "en": [
+   "Tomoe Gozen: Witness My Last Battle now really shows its face when she attacks. Before, you saw the back of the card.",
+   "Eredin: Foul Purpose is face up too when he uses it on a fighter out of reach.",
+   "The same goes for every attack played face up, such as Perfect Shot (Abe Sapien) and attacks against Abe Sapien's Uncanny Intuition. The log mentions it too."
+  ],
+  "id": [
+   "Tomoe Gozen: Witness My Last Battle sekarang benar-benar terbuka saat dia menyerang. Sebelumnya yang terlihat punggung kartunya.",
+   "Eredin: Foul Purpose juga terbuka kalau dipakai ke petarung di luar jangkauan.",
+   "Berlaku juga untuk semua attack yang dimainkan terbuka, seperti Perfect Shot (Abe Sapien) dan attack ke Abe Sapien saat Uncanny Intuition aktif. Log juga mencatatnya."
+  ]
+ },
+ {
   "build": 202612261622,
   "size": 5359156,
   "sha256": "3e1bbc06b44eb966a08b680b84bbed96d58092d894a7f617a86fae9209fb8b04",
@@ -46,11 +62,5 @@
   "size": 5354338,
   "sha256": "b32b63973faacd66fea9da8e0cceefb22d646167af1979426ca372d5dde30c56",
   "note": "Houdini's Escape Artist on the map, clearer Ready, notice when someone asks the bot, 2 minutes to choose, bigger piles o"
- },
- {
-  "build": 202612261427,
-  "size": 5353144,
-  "sha256": "a1fa6f6dc58b4367c476645e29b2f1ff243e2c469378e4502abfbfad3d1ea105",
-  "note": "Check for update and older versions in Settings"
  }
 ]
