@@ -1,5 +1,21 @@
 [
  {
+  "build": 202612261613,
+  "size": 5358726,
+  "sha256": "dc88fcd33f074645bbbee8385fc06ba6776f9f0b61b7780ac3a4c793983d370b",
+  "note": "Deadpool: Gaze of Stone boosts for 4",
+  "en": [
+   "Deadpool: Gaze of Stone now boosts for 4, as printed. It counted as 1.",
+   "Deadpool: Gaze of Stone no longer asks for a mirror. If you win the combat, it deals 8 damage.",
+   "To play online, everyone needs this update."
+  ],
+  "id": [
+   "Deadpool: boost Gaze of Stone sekarang 4, sesuai kartu cetaknya. Sebelumnya terhitung 1.",
+   "Deadpool: Gaze of Stone tidak lagi bertanya soal cermin. Kalau menang combat, langsung 8 damage.",
+   "Untuk main online, semua orang perlu update ini."
+  ]
+ },
+ {
   "build": 202612261609,
   "size": 5356584,
   "sha256": "37a1ccab0503ec7d62d3033fe50896e7092a84eb672189daeb8dabdb84b90a40",
@@ -30,11 +46,5 @@
   "size": 5353081,
   "sha256": "3154214ecb8972e977c915b1b4652325726bdde5b9ce75555ca2ca5f2dffa748",
   "note": "Update from the main menu, update notice, guide with shortcuts, funny chat voice"
- },
- {
-  "build": 202612261358,
-  "size": 5350745,
-  "sha256": "15edf63cfa42beb49a4f595cbc6e2d288de53caa9a387d21de5baccb954a9bd6",
-  "note": "Ready button in rooms, chat with voice and emotes, steady card windows, older versions"
  }
 ]
