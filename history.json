@@ -1,5 +1,21 @@
 [
  {
+  "build": 202612262316,
+  "size": 5376716,
+  "sha256": "c38af837bc1a21d664487a2a62f9429c2ae396aba70a822cf60224f22237ba94",
+  "note": "Comic balloons for chat, bot taunts, map keeps its size",
+  "en": [
+   "Chat during an online match now appears as a comic balloon at the hero's portrait, as if the hero says it. Your own messages too.",
+   "Bots talk: a bot that is ahead teases you now and then. Every hero has its own lines. You can turn this off in Settings, Bot taunts.",
+   "The map keeps its size. A long name in the turn text no longer pushes it down."
+  ],
+  "id": [
+   "Chat saat match online sekarang muncul sebagai balon komik di foto hero, seolah hero-nya yang ngomong. Pesanmu sendiri juga.",
+   "Bot bisa ngomong: bot yang lagi unggul sesekali mengejekmu. Tiap hero punya kalimat sendiri. Bisa dimatikan di Settings, Ejekan bot.",
+   "Ukuran map tidak berubah-ubah lagi. Nama yang panjang di tulisan giliran tidak mendorong map ke bawah."
+  ]
+ },
+ {
   "build": 202612262202,
   "size": 5359737,
   "sha256": "eca3c8f6ccb8a4871d62a720e053b7781625c65be29a12ff4fad172cee05afbe",
@@ -56,11 +72,5 @@
    "Catatan update: setiap habis update, kamu bisa lihat apa saja yang berubah. Bisa dibaca lagi di Pengaturan.",
    "Window update baru menampilkan perubahannya sebelum kamu memasangnya."
   ]
- },
- {
-  "build": 202612261555,
-  "size": 5354338,
-  "sha256": "b32b63973faacd66fea9da8e0cceefb22d646167af1979426ca372d5dde30c56",
-  "note": "Houdini's Escape Artist on the map, clearer Ready, notice when someone asks the bot, 2 minutes to choose, bigger piles o"
  }
 ]
