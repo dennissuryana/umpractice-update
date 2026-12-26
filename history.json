@@ -1,5 +1,19 @@
 [
  {
+  "build": 202612270046,
+  "size": 5379267,
+  "sha256": "dc63d29824a88c23b7f0346e037535dc58a41190ff492a9483b60a7c0f7469a0",
+  "note": "Combat result lists damage from card effects, ready for Android",
+  "en": [
+   "Combat result: damage from card effects is listed too. Igni dealt its 2 damage before as well, but the window only said No damage.",
+   "The game is ready for the Android version: phone layout, hold a card to see it large, and the back button."
+  ],
+  "id": [
+   "Hasil combat: damage dari efek kartu sekarang ikut ditulis. Igni sebenarnya sudah memberi 2 damage, tapi window-nya cuma menulis No damage.",
+   "Game sudah siap untuk versi Android: tampilan HP, tahan kartu untuk melihatnya besar, dan tombol back."
+  ]
+ },
+ {
   "build": 202612262330,
   "size": 5378738,
   "sha256": "b015316539b540340c760fb15942622e8e393e9cad938cd696a0bb6ef4529288",
@@ -59,22 +73,6 @@
   ],
   "id": [
    "Suara chat: selalu suara cowok yang sama. Sebelumnya berubah setelah pesan pertama."
-  ]
- },
- {
-  "build": 202612261613,
-  "size": 5358726,
-  "sha256": "dc88fcd33f074645bbbee8385fc06ba6776f9f0b61b7780ac3a4c793983d370b",
-  "note": "Deadpool: Gaze of Stone boosts for 4",
-  "en": [
-   "Deadpool: Gaze of Stone now boosts for 4, as printed. It counted as 1.",
-   "Deadpool: Gaze of Stone no longer asks for a mirror. If you win the combat, it deals 8 damage.",
-   "To play online, everyone needs this update."
-  ],
-  "id": [
-   "Deadpool: boost Gaze of Stone sekarang 4, sesuai kartu cetaknya. Sebelumnya terhitung 1.",
-   "Deadpool: Gaze of Stone tidak lagi bertanya soal cermin. Kalau menang combat, langsung 8 damage.",
-   "Untuk main online, semua orang perlu update ini."
   ]
  }
 ]
