@@ -1,5 +1,19 @@
 [
  {
+  "build": 202612261609,
+  "size": 5356584,
+  "sha256": "37a1ccab0503ec7d62d3033fe50896e7092a84eb672189daeb8dabdb84b90a40",
+  "note": "What's new: read what changed after every update",
+  "en": [
+   "What's new: after every update you see what changed. You can read it again in Settings.",
+   "The New update window shows the changes before you install."
+  ],
+  "id": [
+   "Catatan update: setiap habis update, kamu bisa lihat apa saja yang berubah. Bisa dibaca lagi di Pengaturan.",
+   "Window update baru menampilkan perubahannya sebelum kamu memasangnya."
+  ]
+ },
+ {
   "build": 202612261555,
   "size": 5354338,
   "sha256": "b32b63973faacd66fea9da8e0cceefb22d646167af1979426ca372d5dde30c56",
