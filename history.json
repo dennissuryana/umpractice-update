@@ -1,5 +1,23 @@
 [
  {
+  "build": 202612262330,
+  "size": 5378738,
+  "sha256": "b015316539b540340c760fb15942622e8e393e9cad938cd696a0bb6ef4529288",
+  "note": "Advisor To The King boosts everything, volume slider",
+  "en": [
+   "Yennefer & Triss: Advisor To The King now adds +1 to every BOOST, also when Yennefer boosts her attack. Before, it only counted for movement.",
+   "Settings: new slider for the volume of the sound effects. The option Quiet is gone, it made hardly any difference.",
+   "Online rooms reconnect at once after your PC was asleep.",
+   "To play online, everyone needs this update."
+  ],
+  "id": [
+   "Yennefer & Triss: Advisor To The King sekarang menambah +1 ke semua BOOST, juga saat Yennefer mem-boost attack-nya. Sebelumnya cuma berlaku untuk gerakan.",
+   "Settings: ada slider baru untuk volume efek suara. Pilihan Pelan dihapus karena hampir tidak ada bedanya.",
+   "Room online langsung tersambung lagi setelah PC-mu sleep.",
+   "Untuk main online, semua harus pakai update ini."
+  ]
+ },
+ {
   "build": 202612262316,
   "size": 5376716,
   "sha256": "c38af837bc1a21d664487a2a62f9429c2ae396aba70a822cf60224f22237ba94",
@@ -57,20 +75,6 @@
    "Deadpool: boost Gaze of Stone sekarang 4, sesuai kartu cetaknya. Sebelumnya terhitung 1.",
    "Deadpool: Gaze of Stone tidak lagi bertanya soal cermin. Kalau menang combat, langsung 8 damage.",
    "Untuk main online, semua orang perlu update ini."
-  ]
- },
- {
-  "build": 202612261609,
-  "size": 5356584,
-  "sha256": "37a1ccab0503ec7d62d3033fe50896e7092a84eb672189daeb8dabdb84b90a40",
-  "note": "What's new: read what changed after every update",
-  "en": [
-   "What's new: after every update you see what changed. You can read it again in Settings.",
-   "The New update window shows the changes before you install."
-  ],
-  "id": [
-   "Catatan update: setiap habis update, kamu bisa lihat apa saja yang berubah. Bisa dibaca lagi di Pengaturan.",
-   "Window update baru menampilkan perubahannya sebelum kamu memasangnya."
   ]
  }
 ]
