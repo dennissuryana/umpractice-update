@@ -1,5 +1,19 @@
 [
  {
+  "build": 202612272317,
+  "size": 5392389,
+  "sha256": "0239dd47d53a54fda94b415948fde794d7fa016b930f23357a0bb3ee8f8e7ca0",
+  "note": "Match log in the menu",
+  "en": [
+   "New: Match log in the menu. Every match you finish is kept there, online and offline, so you can read back what happened turn by turn.",
+   "The log stays on your own device. No points and no ranking: this table is for practice."
+  ],
+  "id": [
+   "Baru: Log match di menu. Setiap match yang selesai disimpan di sana, online maupun offline, jadi kamu bisa baca lagi jalannya giliran demi giliran.",
+   "Log-nya hanya ada di perangkatmu sendiri. Tanpa poin dan tanpa ranking: meja ini untuk latihan."
+  ]
+ },
+ {
   "build": 202612271951,
   "size": 5390155,
   "sha256": "171a010cc068047bb1bf3ae563c2fc16bddb1bcfb12ffdc813a646128251357f",
@@ -67,18 +81,6 @@
    "Ciri: di Pushed To The Brink dan The Lady Of Space And Time cuma angka tertinggi yang tercapai yang berlaku, sesuai aturan resmi.",
    "Perbaikan: dengan bahasa Indonesia dan nickname, match online bisa berhenti karena error.",
    "Untuk main online, semua harus pakai update ini."
-  ]
- },
- {
-  "build": 202612271719,
-  "size": 5380143,
-  "sha256": "76671866a9330290e3089dcaea3d762e969c7f6e0a763ade81c959ae1068959e",
-  "note": "Counters for Voyage and Hammer cards",
-  "en": [
-   "Sinbad and John Henry get the same counter as Ciri: how many Voyage or Hammer cards are in their discard pile."
-  ],
-  "id": [
-   "Sinbad dan John Henry punya penghitung seperti Ciri: jumlah kartu Voyage atau Hammer di discard pile mereka."
   ]
  }
 ]
