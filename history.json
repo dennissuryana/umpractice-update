@@ -1,5 +1,17 @@
 [
  {
+  "build": 202612272328,
+  "size": 5392472,
+  "sha256": "180c79e202815470d0090c353b0360eb2b73cfd1088b584dd30eeb223c83a04a",
+  "note": "Sidekick health shows the maximum",
+  "en": [
+   "Sidekicks show their health like heroes do: what is left and the maximum, for example 6/6."
+  ],
+  "id": [
+   "Nyawa sidekick sekarang tampil seperti hero: sisa dan maksimalnya, misalnya 6/6."
+  ]
+ },
+ {
   "build": 202612272317,
   "size": 5392389,
   "sha256": "0239dd47d53a54fda94b415948fde794d7fa016b930f23357a0bb3ee8f8e7ca0",
@@ -55,32 +67,6 @@
   "id": [
    "Panel di kanan: garis putihnya tidak tertutup kotak gelap lagi, di PC dan Android.",
    "Nonton: kalau host tidak menjawab, sekarang ada petunjuk apa yang perlu dicek."
-  ]
- },
- {
-  "build": 202612271810,
-  "size": 5386873,
-  "sha256": "0db0b0f2dd2aa994b23599109ef4db13a9b31e2f124686b300088e54ee4bb81e",
-  "note": "Spectators, and Ciri follows the official 7 Source rule",
-  "en": [
-   "New: spectators. Type the room code and press Spectate, also while the match is already going on. Up to 6 friends can watch a room, on PC and on Android.",
-   "A spectator changes the point of view with the buttons or the V key, and can chat along. After the match everybody stays in the room, and the next match starts for the spectators by itself.",
-   "The host presses the eye button to remove a spectator, to hide the hands, or to allow no spectators.",
-   "Pressing Join in a room that already has two players no longer disturbs the match.",
-   "Ciri: her cards can only no longer be canceled with 7 or more Source cards in her discard pile. Before, this was always on.",
-   "Ciri: on Pushed To The Brink and The Lady Of Space And Time only the highest number that is reached counts, as in the official rules.",
-   "Fixed: with Indonesian and a nickname, an online match could stop with an error.",
-   "To play online, everyone needs this update."
-  ],
-  "id": [
-   "Baru: penonton. Ketik kode room lalu tekan Nonton, bisa juga saat match sudah berjalan. Maksimal 6 teman bisa menonton satu room, di PC dan Android.",
-   "Penonton bisa ganti sudut pandang lewat tombolnya atau tombol V, dan bisa ikut chat. Setelah match selesai semua tetap di room, dan match berikutnya mulai sendiri untuk penonton.",
-   "Host menekan tombol mata untuk mengeluarkan penonton, menyembunyikan kartu di tangan, atau tidak mengizinkan penonton.",
-   "Menekan Gabung di room yang sudah berisi dua pemain tidak mengganggu match lagi.",
-   "Ciri: kartunya baru tidak bisa di-cancel kalau ada 7 kartu Source atau lebih di discard pile. Sebelumnya ini selalu aktif.",
-   "Ciri: di Pushed To The Brink dan The Lady Of Space And Time cuma angka tertinggi yang tercapai yang berlaku, sesuai aturan resmi.",
-   "Perbaikan: dengan bahasa Indonesia dan nickname, match online bisa berhenti karena error.",
-   "Untuk main online, semua harus pakai update ini."
   ]
  }
 ]
