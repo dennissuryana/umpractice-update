@@ -1,5 +1,17 @@
 [
  {
+  "build": 202612271719,
+  "size": 5380143,
+  "sha256": "76671866a9330290e3089dcaea3d762e969c7f6e0a763ade81c959ae1068959e",
+  "note": "Counters for Voyage and Hammer cards",
+  "en": [
+   "Sinbad and John Henry get the same counter as Ciri: how many Voyage or Hammer cards are in their discard pile."
+  ],
+  "id": [
+   "Sinbad dan John Henry punya penghitung seperti Ciri: jumlah kartu Voyage atau Hammer di discard pile mereka."
+  ]
+ },
+ {
   "build": 202612271714,
   "size": 5379779,
   "sha256": "494d84bfb43b9edf283a7f335f7583e1a4466561ceaec6ed4412d975dca22dbe",
@@ -57,22 +69,6 @@
    "Chat saat match online sekarang muncul sebagai balon komik di foto hero, seolah hero-nya yang ngomong. Pesanmu sendiri juga.",
    "Bot bisa ngomong: bot yang lagi unggul sesekali mengejekmu. Tiap hero punya kalimat sendiri. Bisa dimatikan di Settings, Ejekan bot.",
    "Ukuran map tidak berubah-ubah lagi. Nama yang panjang di tulisan giliran tidak mendorong map ke bawah."
-  ]
- },
- {
-  "build": 202612262202,
-  "size": 5359737,
-  "sha256": "eca3c8f6ccb8a4871d62a720e053b7781625c65be29a12ff4fad172cee05afbe",
-  "note": "Attacks played face up now show the card (Tomoe Gozen and others)",
-  "en": [
-   "Tomoe Gozen: Witness My Last Battle now really shows its face when she attacks. Before, you saw the back of the card.",
-   "Eredin: Foul Purpose is face up too when he uses it on a fighter out of reach.",
-   "The same goes for every attack played face up, such as Perfect Shot (Abe Sapien) and attacks against Abe Sapien's Uncanny Intuition. The log mentions it too."
-  ],
-  "id": [
-   "Tomoe Gozen: Witness My Last Battle sekarang benar-benar terbuka saat dia menyerang. Sebelumnya yang terlihat punggung kartunya.",
-   "Eredin: Foul Purpose juga terbuka kalau dipakai ke petarung di luar jangkauan.",
-   "Berlaku juga untuk semua attack yang dimainkan terbuka, seperti Perfect Shot (Abe Sapien) dan attack ke Abe Sapien saat Uncanny Intuition aktif. Log juga mencatatnya."
   ]
  }
 ]
