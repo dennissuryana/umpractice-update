@@ -1,5 +1,19 @@
 [
  {
+  "build": 202612272343,
+  "size": 5395309,
+  "sha256": "0a6858f7602897aa3bf8f3033a8bb1fb7a9b3ab122791da35b42d2298feb75d6",
+  "note": "Explanations for things on the map",
+  "en": [
+   "Rest the mouse on something special on the map to read what it does: item squares, +1 arrows, one-way arrows, the conveyor belt and doors. On Android, tap it.",
+   "The item squares on the five Marvel maps show the official items. The items themselves are not in this table yet."
+  ],
+  "id": [
+   "Arahkan mouse ke hal khusus di map untuk baca fungsinya: kotak item, panah +1, panah satu arah, conveyor belt, dan pintu. Di Android, tap saja.",
+   "Kotak item di lima map Marvel menampilkan daftar item resminya. Item-nya sendiri belum ada di meja ini."
+  ]
+ },
+ {
   "build": 202612272328,
   "size": 5392472,
   "sha256": "180c79e202815470d0090c353b0360eb2b73cfd1088b584dd30eeb223c83a04a",
@@ -53,20 +67,6 @@
    "Tiap orang di room punya suara cowok sendiri.",
    "Pencet Gabung di room yang kursinya penuh langsung masuk sebagai penonton, juga di tengah match.",
    "Android: suara barunya butuh app terbaru. Jalankan make-apk.bat lagi, lalu pasang di atas yang lama."
-  ]
- },
- {
-  "build": 202612271831,
-  "size": 5387409,
-  "sha256": "8eed2d19538773e9474be05eb60e44e06d09ef005133ff937b6fff6ecc68b0b2",
-  "note": "Panel border stays free, help for spectators",
-  "en": [
-   "The panel at the right: nothing covers the white border any more, on PC and on Android.",
-   "Spectate: when the host does not answer, the window now says what to check."
-  ],
-  "id": [
-   "Panel di kanan: garis putihnya tidak tertutup kotak gelap lagi, di PC dan Android.",
-   "Nonton: kalau host tidak menjawab, sekarang ada petunjuk apa yang perlu dicek."
   ]
  }
 ]
