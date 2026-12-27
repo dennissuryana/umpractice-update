@@ -1,5 +1,19 @@
 [
  {
+  "build": 202612271831,
+  "size": 5387409,
+  "sha256": "8eed2d19538773e9474be05eb60e44e06d09ef005133ff937b6fff6ecc68b0b2",
+  "note": "Panel border stays free, help for spectators",
+  "en": [
+   "The panel at the right: nothing covers the white border any more, on PC and on Android.",
+   "Spectate: when the host does not answer, the window now says what to check."
+  ],
+  "id": [
+   "Panel di kanan: garis putihnya tidak tertutup kotak gelap lagi, di PC dan Android.",
+   "Nonton: kalau host tidak menjawab, sekarang ada petunjuk apa yang perlu dicek."
+  ]
+ },
+ {
   "build": 202612271810,
   "size": 5386873,
   "sha256": "0db0b0f2dd2aa994b23599109ef4db13a9b31e2f124686b300088e54ee4bb81e",
@@ -61,24 +75,6 @@
   "id": [
    "Hasil combat: damage dari efek kartu sekarang ikut ditulis. Igni sebenarnya sudah memberi 2 damage, tapi window-nya cuma menulis No damage.",
    "Game sudah siap untuk versi Android: tampilan HP, tahan kartu untuk melihatnya besar, dan tombol back."
-  ]
- },
- {
-  "build": 202612262330,
-  "size": 5378738,
-  "sha256": "b015316539b540340c760fb15942622e8e393e9cad938cd696a0bb6ef4529288",
-  "note": "Advisor To The King boosts everything, volume slider",
-  "en": [
-   "Yennefer & Triss: Advisor To The King now adds +1 to every BOOST, also when Yennefer boosts her attack. Before, it only counted for movement.",
-   "Settings: new slider for the volume of the sound effects. The option Quiet is gone, it made hardly any difference.",
-   "Online rooms reconnect at once after your PC was asleep.",
-   "To play online, everyone needs this update."
-  ],
-  "id": [
-   "Yennefer & Triss: Advisor To The King sekarang menambah +1 ke semua BOOST, juga saat Yennefer mem-boost attack-nya. Sebelumnya cuma berlaku untuk gerakan.",
-   "Settings: ada slider baru untuk volume efek suara. Pilihan Pelan dihapus karena hampir tidak ada bedanya.",
-   "Room online langsung tersambung lagi setelah PC-mu sleep.",
-   "Untuk main online, semua harus pakai update ini."
   ]
  }
 ]
