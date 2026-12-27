@@ -1,5 +1,31 @@
 [
  {
+  "build": 202612271810,
+  "size": 5386873,
+  "sha256": "0db0b0f2dd2aa994b23599109ef4db13a9b31e2f124686b300088e54ee4bb81e",
+  "note": "Spectators, and Ciri follows the official 7 Source rule",
+  "en": [
+   "New: spectators. Type the room code and press Spectate, also while the match is already going on. Up to 6 friends can watch a room, on PC and on Android.",
+   "A spectator changes the point of view with the buttons or the V key, and can chat along. After the match everybody stays in the room, and the next match starts for the spectators by itself.",
+   "The host presses the eye button to remove a spectator, to hide the hands, or to allow no spectators.",
+   "Pressing Join in a room that already has two players no longer disturbs the match.",
+   "Ciri: her cards can only no longer be canceled with 7 or more Source cards in her discard pile. Before, this was always on.",
+   "Ciri: on Pushed To The Brink and The Lady Of Space And Time only the highest number that is reached counts, as in the official rules.",
+   "Fixed: with Indonesian and a nickname, an online match could stop with an error.",
+   "To play online, everyone needs this update."
+  ],
+  "id": [
+   "Baru: penonton. Ketik kode room lalu tekan Nonton, bisa juga saat match sudah berjalan. Maksimal 6 teman bisa menonton satu room, di PC dan Android.",
+   "Penonton bisa ganti sudut pandang lewat tombolnya atau tombol V, dan bisa ikut chat. Setelah match selesai semua tetap di room, dan match berikutnya mulai sendiri untuk penonton.",
+   "Host menekan tombol mata untuk mengeluarkan penonton, menyembunyikan kartu di tangan, atau tidak mengizinkan penonton.",
+   "Menekan Gabung di room yang sudah berisi dua pemain tidak mengganggu match lagi.",
+   "Ciri: kartunya baru tidak bisa di-cancel kalau ada 7 kartu Source atau lebih di discard pile. Sebelumnya ini selalu aktif.",
+   "Ciri: di Pushed To The Brink dan The Lady Of Space And Time cuma angka tertinggi yang tercapai yang berlaku, sesuai aturan resmi.",
+   "Perbaikan: dengan bahasa Indonesia dan nickname, match online bisa berhenti karena error.",
+   "Untuk main online, semua harus pakai update ini."
+  ]
+ },
+ {
   "build": 202612271719,
   "size": 5380143,
   "sha256": "76671866a9330290e3089dcaea3d762e969c7f6e0a763ade81c959ae1068959e",
@@ -53,22 +79,6 @@
    "Settings: ada slider baru untuk volume efek suara. Pilihan Pelan dihapus karena hampir tidak ada bedanya.",
    "Room online langsung tersambung lagi setelah PC-mu sleep.",
    "Untuk main online, semua harus pakai update ini."
-  ]
- },
- {
-  "build": 202612262316,
-  "size": 5376716,
-  "sha256": "c38af837bc1a21d664487a2a62f9429c2ae396aba70a822cf60224f22237ba94",
-  "note": "Comic balloons for chat, bot taunts, map keeps its size",
-  "en": [
-   "Chat during an online match now appears as a comic balloon at the hero's portrait, as if the hero says it. Your own messages too.",
-   "Bots talk: a bot that is ahead teases you now and then. Every hero has its own lines. You can turn this off in Settings, Bot taunts.",
-   "The map keeps its size. A long name in the turn text no longer pushes it down."
-  ],
-  "id": [
-   "Chat saat match online sekarang muncul sebagai balon komik di foto hero, seolah hero-nya yang ngomong. Pesanmu sendiri juga.",
-   "Bot bisa ngomong: bot yang lagi unggul sesekali mengejekmu. Tiap hero punya kalimat sendiri. Bisa dimatikan di Settings, Ejekan bot.",
-   "Ukuran map tidak berubah-ubah lagi. Nama yang panjang di tulisan giliran tidak mendorong map ke bawah."
   ]
  }
 ]
