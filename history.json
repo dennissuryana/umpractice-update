@@ -1,5 +1,17 @@
 [
  {
+  "build": 202612271951,
+  "size": 5390155,
+  "sha256": "171a010cc068047bb1bf3ae563c2fc16bddb1bcfb12ffdc813a646128251357f",
+  "note": "Four different Indonesian chat voices",
+  "en": [
+   "Chat voice: Indonesian messages too now have up to four really different voices, one for each person, when the PC has them."
+  ],
+  "id": [
+   "Suara chat: untuk pesan Indonesia, sampai empat orang sekarang suaranya benar-benar beda, kalau suaranya ada di PC itu."
+  ]
+ },
+ {
   "build": 202612271939,
   "size": 5390106,
   "sha256": "a55b1afed114b4416d814cb8c4df45345d949c4f22baec5e5d48322714a623b0",
@@ -67,18 +79,6 @@
   ],
   "id": [
    "Sinbad dan John Henry punya penghitung seperti Ciri: jumlah kartu Voyage atau Hammer di discard pile mereka."
-  ]
- },
- {
-  "build": 202612271714,
-  "size": 5379779,
-  "sha256": "494d84bfb43b9edf283a7f335f7583e1a4466561ceaec6ed4412d975dca22dbe",
-  "note": "Ciri: counter for Source cards",
-  "en": [
-   "Ciri: a blue counter at her portrait shows how many Source cards are in her discard pile. Her opponent sees it too."
-  ],
-  "id": [
-   "Ciri: penghitung biru di dekat fotonya menunjukkan jumlah kartu Source di discard pile. Lawannya juga bisa melihatnya."
   ]
  }
 ]
