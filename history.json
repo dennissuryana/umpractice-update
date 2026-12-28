@@ -1,5 +1,17 @@
 [
  {
+  "build": 202612281220,
+  "size": 5395949,
+  "sha256": "05d129057b8a3fbeef029e2c5be0433aa5cb448df8a93262e1074e721e1fe15a",
+  "note": "Wolves show their full move at the start of a maneuver",
+  "en": [
+   "Ancient Leshen: when you start a maneuver, the green spaces now show the Wolves' full move of 3 at once. The same for Rosie with her Merlin Engine."
+  ],
+  "id": [
+   "Ancient Leshen: saat mulai maneuver, space hijau sekarang langsung menampilkan gerak penuh Wolves, yaitu 3. Sama juga untuk Rosie dengan Merlin Engine."
+  ]
+ },
+ {
   "build": 202612281146,
   "size": 5396016,
   "sha256": "46d21ce076de5b882e30450261e8856cba8a99a5ae10db785c9e51db23fce90e",
@@ -51,18 +63,6 @@
   "id": [
    "Baru: Log match di menu. Setiap match yang selesai disimpan di sana, online maupun offline, jadi kamu bisa baca lagi jalannya giliran demi giliran.",
    "Log-nya hanya ada di perangkatmu sendiri. Tanpa poin dan tanpa ranking: meja ini untuk latihan."
-  ]
- },
- {
-  "build": 202612271951,
-  "size": 5390155,
-  "sha256": "171a010cc068047bb1bf3ae563c2fc16bddb1bcfb12ffdc813a646128251357f",
-  "note": "Four different Indonesian chat voices",
-  "en": [
-   "Chat voice: Indonesian messages too now have up to four really different voices, one for each person, when the PC has them."
-  ],
-  "id": [
-   "Suara chat: untuk pesan Indonesia, sampai empat orang sekarang suaranya benar-benar beda, kalau suaranya ada di PC itu."
   ]
  }
 ]
