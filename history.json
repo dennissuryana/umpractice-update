@@ -1,5 +1,23 @@
 [
  {
+  "build": 202612281807,
+  "size": 5428224,
+  "sha256": "ebcd491d5cb0d495dec53b1cb9ac01dbad5150d5a154e59c693496b0597dcdd2",
+  "note": "Battlefield items on five maps, bonus attack pictures",
+  "en": [
+   "Battlefield items now work on Navy Pier, Helicarrier, Hell's Kitchen, Sanctum Sanctorum and The Raft. Six random tokens lie on the map, and each works once.",
+   "Lightning squares: stand on the space it touches and use it as one of your actions. Burst and shield squares: add the number to your attack or defense card.",
+   "Bonus attacks such as Achilles' Relentless Assault now show the picture of the card they come from.",
+   "Online: everyone in the room needs this version, so press Update before you play."
+  ],
+  "id": [
+   "Item battlefield sekarang berfungsi di Navy Pier, Helicarrier, Hell's Kitchen, Sanctum Sanctorum, dan The Raft. Ada 6 token acak di map, tiap token cuma bisa dipakai sekali.",
+   "Kotak petir: berdiri di petak yang menempel, lalu pakai sebagai salah satu action-mu. Kotak ledakan dan perisai: angkanya ditambahkan ke kartu attack atau defense-mu.",
+   "Bonus attack seperti Relentless Assault milik Achilles sekarang menampilkan gambar kartu asalnya.",
+   "Online: semua orang di room harus pakai versi ini, jadi tekan Update dulu sebelum main."
+  ]
+ },
+ {
   "build": 202612281305,
   "size": 5423254,
   "sha256": "9c1bfd42445bc8fe6c555a0a87f43891f4f010707a5c368ea106d4e9bc7eea92",
@@ -51,20 +69,6 @@
   ],
   "id": [
    "Ancient Leshen: saat mulai maneuver, space hijau sekarang langsung menampilkan gerak penuh Wolves, yaitu 3. Sama juga untuk Rosie dengan Merlin Engine."
-  ]
- },
- {
-  "build": 202612281146,
-  "size": 5396016,
-  "sha256": "46d21ce076de5b882e30450261e8856cba8a99a5ae10db785c9e51db23fce90e",
-  "note": "Basket and cauldron symbols, more bonuses at the portrait",
-  "en": [
-   "Little Red Riding Hood: the symbol in her basket is shown next to her name, the same one as on the cards. The Wayward Sisters show their cauldron symbols too.",
-   "More bonuses you can see at the portrait: Titania's discarded glamours, the boost on top of Moon Knight's discard pile, and when Golden Bat, the Ancient Leshen or Achilles attacks stronger. Michelangelo shows the cards played this turn."
-  ],
-  "id": [
-   "Little Red Riding Hood: simbol di keranjangnya tampil di dekat namanya, sama seperti di kartunya. The Wayward Sisters juga menampilkan simbol di kualinya.",
-   "Bonus lain yang sekarang terlihat di dekat potret: glamour Titania yang sudah dibuang, boost di atas discard pile Moon Knight, dan saat attack Golden Bat, Ancient Leshen, atau Achilles sedang lebih kuat. Michelangelo menampilkan jumlah kartu yang dimainkan di giliran ini."
   ]
  }
 ]
