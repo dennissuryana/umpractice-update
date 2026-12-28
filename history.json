@@ -1,5 +1,17 @@
 [
  {
+  "build": 202612281253,
+  "size": 5396841,
+  "sha256": "cf28c968ee8bf3ff5afca6a9f7e2a6bfb8e93c5ba70b3d28228985f65312f3ac",
+  "note": "KABOOM! in the chat",
+  "en": [
+   "Deadpool's Exploding Card: when you press KABOOM!, the game shouts it in the chat for you and the chat voice says it to everyone. No more lying."
+  ],
+  "id": [
+   "Exploding Card Deadpool: begitu pencet KABOOM!, game langsung teriak di chat atas nama kamu dan suara chat membacakannya ke semua orang. Nggak bisa bohong lagi."
+  ]
+ },
+ {
   "build": 202612281229,
   "size": 5396645,
   "sha256": "596ab6dcbd1eec4731f034cc775a7a20c1163daf46456682b5c21217f4543093",
@@ -53,18 +65,6 @@
   "id": [
    "Arahkan mouse ke hal khusus di map untuk baca fungsinya: kotak item, panah +1, panah satu arah, conveyor belt, dan pintu. Di Android, tap saja.",
    "Kotak item di lima map Marvel menampilkan daftar item resminya. Item-nya sendiri belum ada di meja ini."
-  ]
- },
- {
-  "build": 202612272328,
-  "size": 5392472,
-  "sha256": "180c79e202815470d0090c353b0360eb2b73cfd1088b584dd30eeb223c83a04a",
-  "note": "Sidekick health shows the maximum",
-  "en": [
-   "Sidekicks show their health like heroes do: what is left and the maximum, for example 6/6."
-  ],
-  "id": [
-   "Nyawa sidekick sekarang tampil seperti hero: sisa dan maksimalnya, misalnya 6/6."
   ]
  }
 ]
