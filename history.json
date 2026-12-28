@@ -1,5 +1,21 @@
 [
  {
+  "build": 202612281229,
+  "size": 5396645,
+  "sha256": "596ab6dcbd1eec4731f034cc775a7a20c1163daf46456682b5c21217f4543093",
+  "note": "Deadpool: Logan and the funny questions",
+  "en": [
+   "Deadpool: if your opponent's nickname is Logan, all his attacks get +5, like on his character card.",
+   "Deadpool's real-life questions (food, card sleeve, exploding noise, owning the set) now sound like Deadpool. Do not lie, LOL.",
+   "Online: everyone in the room needs this version, so press Update before you play."
+  ],
+  "id": [
+   "Deadpool: kalau nickname lawannya Logan, semua attack-nya +5, sesuai character card-nya.",
+   "Pertanyaan dunia nyata Deadpool (makanan, sleeve kartu, suara ledakan, punya set-nya) sekarang ngomongnya ala Deadpool. Jangan bohong ya!",
+   "Online: semua orang di room harus pakai versi ini, jadi tekan Update dulu sebelum main."
+  ]
+ },
+ {
   "build": 202612281220,
   "size": 5395949,
   "sha256": "05d129057b8a3fbeef029e2c5be0433aa5cb448df8a93262e1074e721e1fe15a",
@@ -49,20 +65,6 @@
   ],
   "id": [
    "Nyawa sidekick sekarang tampil seperti hero: sisa dan maksimalnya, misalnya 6/6."
-  ]
- },
- {
-  "build": 202612272317,
-  "size": 5392389,
-  "sha256": "0239dd47d53a54fda94b415948fde794d7fa016b930f23357a0bb3ee8f8e7ca0",
-  "note": "Match log in the menu",
-  "en": [
-   "New: Match log in the menu. Every match you finish is kept there, online and offline, so you can read back what happened turn by turn.",
-   "The log stays on your own device. No points and no ranking: this table is for practice."
-  ],
-  "id": [
-   "Baru: Log match di menu. Setiap match yang selesai disimpan di sana, online maupun offline, jadi kamu bisa baca lagi jalannya giliran demi giliran.",
-   "Log-nya hanya ada di perangkatmu sendiri. Tanpa poin dan tanpa ranking: meja ini untuk latihan."
   ]
  }
 ]
