@@ -1,5 +1,23 @@
 [
  {
+  "build": 202612290021,
+  "size": 5433374,
+  "sha256": "c659a3b022fb485739259c667e67dc4277925954b9e9641039ba9e77b6214abd",
+  "note": "Pandemonium's dangerous paths, vote on map rules, trails stay",
+  "en": [
+   "Pandemonium (Hellboy): the jagged paths now hurt. A fighter that crosses one takes 1 damage, also when it is pushed, at most once per turn. Your fighters take the safe way when their movement allows it, and a red −1 marks the spaces that cost health.",
+   "Vote on the map: when a map has battlefield items, doors, +1 arrows, a conveyor belt or dangerous paths, every player is asked before the match. One yes turns them on. They are only off when everyone says no.",
+   "The trail of a move no longer disappears by itself. It stays until your next action or the next turn.",
+   "Online: everyone in the room needs this version, so press Update before you play."
+  ],
+  "id": [
+   "Pandemonium (Hellboy): jalur bergerigi sekarang melukai. Fighter yang melewatinya kena 1 damage, termasuk kalau didorong, paling banyak sekali per giliran. Fighter kamu otomatis lewat jalan aman kalau movement-nya cukup, dan tanda merah −1 menandai space yang makan health.",
+   "Vote soal map: kalau map punya battlefield item, pintu, panah +1, conveyor belt, atau jalur berbahaya, semua pemain ditanya sebelum match. Satu suara ya sudah cukup untuk menyalakan. Baru mati kalau semua bilang tidak.",
+   "Garis bekas jalan nggak hilang sendiri lagi. Garisnya tetap ada sampai action kamu berikutnya atau giliran berikutnya.",
+   "Online: semua orang di room harus pakai versi ini, jadi tekan Update dulu sebelum main."
+  ]
+ },
+ {
   "build": 202612282229,
   "size": 5431031,
   "sha256": "9eca947adc15e411984f4676bc45ec0b01154f157912c63f9c5382276f90e576",
@@ -59,18 +77,6 @@
   "id": [
    "Little Red Riding Hood: keranjangnya sekarang pakai gambar simbol untuk kulit serigala, bunga, pedang, dan 'satu item bebas'. Digambar oleh Fachrul, makasih!",
    "Deadpool: semua orang di room sekarang lihat jawaban pertanyaan dunia nyatanya, misalnya 'Dennis bersumpah ada makanan di meja'. Nggak percaya? Bahas di chat."
-  ]
- },
- {
-  "build": 202612281253,
-  "size": 5396841,
-  "sha256": "cf28c968ee8bf3ff5afca6a9f7e2a6bfb8e93c5ba70b3d28228985f65312f3ac",
-  "note": "KABOOM! in the chat",
-  "en": [
-   "Deadpool's Exploding Card: when you press KABOOM!, the game shouts it in the chat for you and the chat voice says it to everyone. No more lying."
-  ],
-  "id": [
-   "Exploding Card Deadpool: begitu pencet KABOOM!, game langsung teriak di chat atas nama kamu dan suara chat membacakannya ke semua orang. Nggak bisa bohong lagi."
   ]
  }
 ]
