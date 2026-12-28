@@ -1,5 +1,19 @@
 [
  {
+  "build": 202612281305,
+  "size": 5423254,
+  "sha256": "9c1bfd42445bc8fe6c555a0a87f43891f4f010707a5c368ea106d4e9bc7eea92",
+  "note": "Little Red symbols, Deadpool's answers shown",
+  "en": [
+   "Little Red Riding Hood: the basket now shows picture symbols for the wolf skin, the flower, the blades and 'any one item'. Drawn by Fachrul, thank you!",
+   "Deadpool: everyone in the room now sees how he answered his real-life questions, for example 'Dennis swears there is food on the table'. Not convinced? Talk it out in the chat."
+  ],
+  "id": [
+   "Little Red Riding Hood: keranjangnya sekarang pakai gambar simbol untuk kulit serigala, bunga, pedang, dan 'satu item bebas'. Digambar oleh Fachrul, makasih!",
+   "Deadpool: semua orang di room sekarang lihat jawaban pertanyaan dunia nyatanya, misalnya 'Dennis bersumpah ada makanan di meja'. Nggak percaya? Bahas di chat."
+  ]
+ },
+ {
   "build": 202612281253,
   "size": 5396841,
   "sha256": "cf28c968ee8bf3ff5afca6a9f7e2a6bfb8e93c5ba70b3d28228985f65312f3ac",
@@ -51,20 +65,6 @@
   "id": [
    "Little Red Riding Hood: simbol di keranjangnya tampil di dekat namanya, sama seperti di kartunya. The Wayward Sisters juga menampilkan simbol di kualinya.",
    "Bonus lain yang sekarang terlihat di dekat potret: glamour Titania yang sudah dibuang, boost di atas discard pile Moon Knight, dan saat attack Golden Bat, Ancient Leshen, atau Achilles sedang lebih kuat. Michelangelo menampilkan jumlah kartu yang dimainkan di giliran ini."
-  ]
- },
- {
-  "build": 202612272343,
-  "size": 5395309,
-  "sha256": "0a6858f7602897aa3bf8f3033a8bb1fb7a9b3ab122791da35b42d2298feb75d6",
-  "note": "Explanations for things on the map",
-  "en": [
-   "Rest the mouse on something special on the map to read what it does: item squares, +1 arrows, one-way arrows, the conveyor belt and doors. On Android, tap it.",
-   "The item squares on the five Marvel maps show the official items. The items themselves are not in this table yet."
-  ],
-  "id": [
-   "Arahkan mouse ke hal khusus di map untuk baca fungsinya: kotak item, panah +1, panah satu arah, conveyor belt, dan pintu. Di Android, tap saja.",
-   "Kotak item di lima map Marvel menampilkan daftar item resminya. Item-nya sendiri belum ada di meja ini."
   ]
  }
 ]
