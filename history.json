@@ -1,5 +1,21 @@
 [
  {
+  "build": 202612282229,
+  "size": 5431031,
+  "sha256": "9eca947adc15e411984f4676bc45ec0b01154f157912c63f9c5382276f90e576",
+  "note": "Clearer map: trails, M to look under fighters, Naglfar icons",
+  "en": [
+   "Clearer map: the trail of a move now follows the real paths and fades after 6 seconds. It used to be a straight line, which could look like a path that isn't there.",
+   "Fighters in the way? Hold M, or the new map button, to see the whole map under them. A quick tap on the button keeps it on until your next tap.",
+   "Naglfar: when a fighter stands on a space with an icon, the icon shows small beside it. Two spaces with the same icon are adjacent."
+  ],
+  "id": [
+   "Map lebih jelas: garis bekas jalan sekarang ngikutin jalur asli dan hilang setelah 6 detik. Dulu garisnya lurus, jadi bisa dikira ada jalur padahal nggak ada.",
+   "Ketutupan karakter? Tahan M, atau tombol map yang baru, buat lihat seluruh map di baliknya. Kalau tombolnya dipencet sebentar, tetap nyala sampai pencetan berikutnya.",
+   "Naglfar: kalau ada fighter di space yang punya ikon, ikonnya muncul kecil di sampingnya. Dua space dengan ikon yang sama itu adjacent."
+  ]
+ },
+ {
   "build": 202612281833,
   "size": 5428214,
   "sha256": "fdad85d5fbce7b2ded29d871508108da7acb73887825beb90a6800e6a2dcee41",
@@ -55,22 +71,6 @@
   ],
   "id": [
    "Exploding Card Deadpool: begitu pencet KABOOM!, game langsung teriak di chat atas nama kamu dan suara chat membacakannya ke semua orang. Nggak bisa bohong lagi."
-  ]
- },
- {
-  "build": 202612281229,
-  "size": 5396645,
-  "sha256": "596ab6dcbd1eec4731f034cc775a7a20c1163daf46456682b5c21217f4543093",
-  "note": "Deadpool: Logan and the funny questions",
-  "en": [
-   "Deadpool: if your opponent's nickname is Logan, all his attacks get +5, like on his character card.",
-   "Deadpool's real-life questions (food, card sleeve, exploding noise, owning the set) now sound like Deadpool. Do not lie, LOL.",
-   "Online: everyone in the room needs this version, so press Update before you play."
-  ],
-  "id": [
-   "Deadpool: kalau nickname lawannya Logan, semua attack-nya +5, sesuai character card-nya.",
-   "Pertanyaan dunia nyata Deadpool (makanan, sleeve kartu, suara ledakan, punya set-nya) sekarang ngomongnya ala Deadpool. Jangan bohong ya!",
-   "Online: semua orang di room harus pakai versi ini, jadi tekan Update dulu sebelum main."
   ]
  }
 ]
