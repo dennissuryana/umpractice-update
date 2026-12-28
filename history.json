@@ -1,5 +1,19 @@
 [
  {
+  "build": 202612281833,
+  "size": 5428214,
+  "sha256": "fdad85d5fbce7b2ded29d871508108da7acb73887825beb90a6800e6a2dcee41",
+  "note": "Item rulings from the official list",
+  "en": [
+   "Battlefield items: rulings from the officially endorsed list. A combat item you didn't use on the first attack can be added to the bonus attack. Laser Turret can hit any fighter in the zone.",
+   "Online: everyone in the room needs this version, so press Update before you play."
+  ],
+  "id": [
+   "Item battlefield: disamakan dengan daftar ruling yang diakui resmi. Combat item yang belum dipakai di attack pertama bisa ditambahkan ke bonus attack. Laser Turret bisa mengenai petarung mana saja di zone itu.",
+   "Online: semua orang di room harus pakai versi ini, jadi tekan Update dulu sebelum main."
+  ]
+ },
+ {
   "build": 202612281807,
   "size": 5428224,
   "sha256": "ebcd491d5cb0d495dec53b1cb9ac01dbad5150d5a154e59c693496b0597dcdd2",
@@ -57,18 +71,6 @@
    "Deadpool: kalau nickname lawannya Logan, semua attack-nya +5, sesuai character card-nya.",
    "Pertanyaan dunia nyata Deadpool (makanan, sleeve kartu, suara ledakan, punya set-nya) sekarang ngomongnya ala Deadpool. Jangan bohong ya!",
    "Online: semua orang di room harus pakai versi ini, jadi tekan Update dulu sebelum main."
-  ]
- },
- {
-  "build": 202612281220,
-  "size": 5395949,
-  "sha256": "05d129057b8a3fbeef029e2c5be0433aa5cb448df8a93262e1074e721e1fe15a",
-  "note": "Wolves show their full move at the start of a maneuver",
-  "en": [
-   "Ancient Leshen: when you start a maneuver, the green spaces now show the Wolves' full move of 3 at once. The same for Rosie with her Merlin Engine."
-  ],
-  "id": [
-   "Ancient Leshen: saat mulai maneuver, space hijau sekarang langsung menampilkan gerak penuh Wolves, yaitu 3. Sama juga untuk Rosie dengan Merlin Engine."
   ]
  }
 ]
