@@ -1,5 +1,19 @@
 [
  {
+  "build": 202612281146,
+  "size": 5396016,
+  "sha256": "46d21ce076de5b882e30450261e8856cba8a99a5ae10db785c9e51db23fce90e",
+  "note": "Basket and cauldron symbols, more bonuses at the portrait",
+  "en": [
+   "Little Red Riding Hood: the symbol in her basket is shown next to her name, the same one as on the cards. The Wayward Sisters show their cauldron symbols too.",
+   "More bonuses you can see at the portrait: Titania's discarded glamours, the boost on top of Moon Knight's discard pile, and when Golden Bat, the Ancient Leshen or Achilles attacks stronger. Michelangelo shows the cards played this turn."
+  ],
+  "id": [
+   "Little Red Riding Hood: simbol di keranjangnya tampil di dekat namanya, sama seperti di kartunya. The Wayward Sisters juga menampilkan simbol di kualinya.",
+   "Bonus lain yang sekarang terlihat di dekat potret: glamour Titania yang sudah dibuang, boost di atas discard pile Moon Knight, dan saat attack Golden Bat, Ancient Leshen, atau Achilles sedang lebih kuat. Michelangelo menampilkan jumlah kartu yang dimainkan di giliran ini."
+  ]
+ },
+ {
   "build": 202612272343,
   "size": 5395309,
   "sha256": "0a6858f7602897aa3bf8f3033a8bb1fb7a9b3ab122791da35b42d2298feb75d6",
@@ -49,24 +63,6 @@
   ],
   "id": [
    "Suara chat: untuk pesan Indonesia, sampai empat orang sekarang suaranya benar-benar beda, kalau suaranya ada di PC itu."
-  ]
- },
- {
-  "build": 202612271939,
-  "size": 5390106,
-  "sha256": "a55b1afed114b4416d814cb8c4df45345d949c4f22baec5e5d48322714a623b0",
-  "note": "Chat voices by language and person, Join watches a full room",
-  "en": [
-   "Chat voice: Indonesian messages are read by an Indonesian voice, English messages by an English one.",
-   "Everybody in the room has a male voice of his own.",
-   "Join on a room with no free seat takes you straight in as a spectator, also in the middle of a match.",
-   "Android: the new voices need the newest app. Run make-apk.bat again and install it over the old one."
-  ],
-  "id": [
-   "Suara chat: pesan Indonesia dibaca suara Indonesia, pesan Inggris dibaca suara Inggris.",
-   "Tiap orang di room punya suara cowok sendiri.",
-   "Pencet Gabung di room yang kursinya penuh langsung masuk sebagai penonton, juga di tengah match.",
-   "Android: suara barunya butuh app terbaru. Jalankan make-apk.bat lagi, lalu pasang di atas yang lama."
   ]
  }
 ]
