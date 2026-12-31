@@ -1,5 +1,23 @@
 [
  {
+  "build": 202701010422,
+  "size": 5437535,
+  "sha256": "246db43d3aeef0f53251e7ecbf8f45c340f213e6352c0d49cb34c2d2ce11e87e",
+  "note": "Much stronger top bot",
+  "en": [
+   "Supreme Global Elite is much stronger: it now plans your answers and its own next moves, several choices ahead. It takes a little longer to think, up to about 3 seconds per choice.",
+   "That bot no longer wastes cards on pointless boosts. It boosts a move only when it needs the extra distance.",
+   "It still never looks at your hand.",
+   "Attacking a neighbor of another color: the line between the two spaces lights up, with a short explanation."
+  ],
+  "id": [
+   "Supreme Global Elite jauh lebih kuat: sekarang dia memperhitungkan balasanmu dan langkah dia berikutnya, beberapa pilihan ke depan. Mikirnya sedikit lebih lama, sampai sekitar 3 detik per pilihan.",
+   "Bot itu nggak buang kartu lagi buat boost yang nggak perlu. Dia boost gerakan cuma kalau memang butuh jarak tambahan.",
+   "Dia tetap nggak pernah ngintip hand kamu.",
+   "Menyerang tetangga yang beda warna: garis di antara kedua space menyala, plus penjelasan singkat."
+  ]
+ },
+ {
   "build": 202612311341,
   "size": 5434845,
   "sha256": "bad750a2517b5f2ae1aac908515b46d7b98922e92d37db33187d9cc4cc6d0772",
@@ -62,24 +80,6 @@
   ],
   "id": [
    "Item battlefield: disamakan dengan daftar ruling yang diakui resmi. Combat item yang belum dipakai di attack pertama bisa ditambahkan ke bonus attack. Laser Turret bisa mengenai petarung mana saja di zone itu.",
-   "Online: semua orang di room harus pakai versi ini, jadi tekan Update dulu sebelum main."
-  ]
- },
- {
-  "build": 202612281807,
-  "size": 5428224,
-  "sha256": "ebcd491d5cb0d495dec53b1cb9ac01dbad5150d5a154e59c693496b0597dcdd2",
-  "note": "Battlefield items on five maps, bonus attack pictures",
-  "en": [
-   "Battlefield items now work on Navy Pier, Helicarrier, Hell's Kitchen, Sanctum Sanctorum and The Raft. Six random tokens lie on the map, and each works once.",
-   "Lightning squares: stand on the space it touches and use it as one of your actions. Burst and shield squares: add the number to your attack or defense card.",
-   "Bonus attacks such as Achilles' Relentless Assault now show the picture of the card they come from.",
-   "Online: everyone in the room needs this version, so press Update before you play."
-  ],
-  "id": [
-   "Item battlefield sekarang berfungsi di Navy Pier, Helicarrier, Hell's Kitchen, Sanctum Sanctorum, dan The Raft. Ada 6 token acak di map, tiap token cuma bisa dipakai sekali.",
-   "Kotak petir: berdiri di petak yang menempel, lalu pakai sebagai salah satu action-mu. Kotak ledakan dan perisai: angkanya ditambahkan ke kartu attack atau defense-mu.",
-   "Bonus attack seperti Relentless Assault milik Achilles sekarang menampilkan gambar kartu asalnya.",
    "Online: semua orang di room harus pakai versi ini, jadi tekan Update dulu sebelum main."
   ]
  }
