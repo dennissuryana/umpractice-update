@@ -1,5 +1,23 @@
 [
  {
+  "build": 202612311341,
+  "size": 5434845,
+  "sha256": "bad750a2517b5f2ae1aac908515b46d7b98922e92d37db33187d9cc4cc6d0772",
+  "note": "Elektra's zones, Loki's tricks",
+  "en": [
+   "Elektra: when she resurrects, no two of her fighters may share a color any more. A space with two colors counts as both zones, so a Hand on a red and blue space keeps the others out of red and blue.",
+   "Loki: when he reveals a card from your hand (Laevateinn, Svadilfari's Lure), he may pick a trick on purpose, because he can tell it by its back. A trick you discard may also go to his discard pile.",
+   "Loki's tricks in your hand now have a gold frame and a LOKI label, and the game explains what happens when you play, discard or keep one.",
+   "Online: everyone in the room needs this version, so press Update before you play."
+  ],
+  "id": [
+   "Elektra: saat resurrect, tidak boleh ada dua fighter-nya yang warnanya sama. Space dua warna dihitung dua zone, jadi Hand di space merah dan biru menutup merah dan biru untuk yang lain.",
+   "Loki: saat membuka kartu dari hand kamu (Laevateinn, Svadilfari's Lure), dia boleh sengaja memilih trick, karena punggung kartunya kelihatan beda. Trick yang kamu buang juga boleh masuk ke discard pile Loki.",
+   "Trick Loki di hand kamu sekarang punya bingkai emas dan label LOKI, dan game menjelaskan apa yang terjadi kalau dimainkan, dibuang, atau disimpan.",
+   "Online: semua orang di room harus pakai versi ini, jadi tekan Update dulu sebelum main."
+  ]
+ },
+ {
   "build": 202612290021,
   "size": 5433374,
   "sha256": "c659a3b022fb485739259c667e67dc4277925954b9e9641039ba9e77b6214abd",
@@ -63,20 +81,6 @@
    "Kotak petir: berdiri di petak yang menempel, lalu pakai sebagai salah satu action-mu. Kotak ledakan dan perisai: angkanya ditambahkan ke kartu attack atau defense-mu.",
    "Bonus attack seperti Relentless Assault milik Achilles sekarang menampilkan gambar kartu asalnya.",
    "Online: semua orang di room harus pakai versi ini, jadi tekan Update dulu sebelum main."
-  ]
- },
- {
-  "build": 202612281305,
-  "size": 5423254,
-  "sha256": "9c1bfd42445bc8fe6c555a0a87f43891f4f010707a5c368ea106d4e9bc7eea92",
-  "note": "Little Red symbols, Deadpool's answers shown",
-  "en": [
-   "Little Red Riding Hood: the basket now shows picture symbols for the wolf skin, the flower, the blades and 'any one item'. Drawn by Fachrul, thank you!",
-   "Deadpool: everyone in the room now sees how he answered his real-life questions, for example 'Dennis swears there is food on the table'. Not convinced? Talk it out in the chat."
-  ],
-  "id": [
-   "Little Red Riding Hood: keranjangnya sekarang pakai gambar simbol untuk kulit serigala, bunga, pedang, dan 'satu item bebas'. Digambar oleh Fachrul, makasih!",
-   "Deadpool: semua orang di room sekarang lihat jawaban pertanyaan dunia nyatanya, misalnya 'Dennis bersumpah ada makanan di meja'. Nggak percaya? Bahas di chat."
   ]
  }
 ]
