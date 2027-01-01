@@ -1,5 +1,19 @@
 [
  {
+  "build": 202701011536,
+  "size": 5441401,
+  "sha256": "7b90a272222bcecb024efd65e8bc879dd258b64a128aab20250e61b906ecd10e",
+  "note": "Bots save their healing cards",
+  "en": [
+   "Bots save healing for when it is needed. Hellboy no longer throws away both Pancakes! on turn 1 at full health, and 15 other heroes with healing schemes follow the same idea.",
+   "Battle log: a card name is now underlined in the color of the player who owns the card."
+  ],
+  "id": [
+   "Bot sekarang menyimpan kartu heal sampai memang dibutuhkan. Hellboy nggak lagi buang dua Pancakes! di giliran 1 saat health penuh, dan 15 hero lain yang punya scheme heal ikut aturan yang sama.",
+   "Battle log: garis bawah nama kartu sekarang sesuai warna pemilik kartunya."
+  ]
+ },
+ {
   "build": 202701011402,
   "size": 5440849,
   "sha256": "562ff28657612d8ee3cc2f247fd8dc3161100b18977d5f623fcd7a53b40287cc",
@@ -67,22 +81,6 @@
    "Vote soal map: kalau map punya battlefield item, pintu, panah +1, conveyor belt, atau jalur berbahaya, semua pemain ditanya sebelum match. Satu suara ya sudah cukup untuk menyalakan. Baru mati kalau semua bilang tidak.",
    "Garis bekas jalan nggak hilang sendiri lagi. Garisnya tetap ada sampai action kamu berikutnya atau giliran berikutnya.",
    "Online: semua orang di room harus pakai versi ini, jadi tekan Update dulu sebelum main."
-  ]
- },
- {
-  "build": 202612282229,
-  "size": 5431031,
-  "sha256": "9eca947adc15e411984f4676bc45ec0b01154f157912c63f9c5382276f90e576",
-  "note": "Clearer map: trails, M to look under fighters, Naglfar icons",
-  "en": [
-   "Clearer map: the trail of a move now follows the real paths and fades after 6 seconds. It used to be a straight line, which could look like a path that isn't there.",
-   "Fighters in the way? Hold M, or the new map button, to see the whole map under them. A quick tap on the button keeps it on until your next tap.",
-   "Naglfar: when a fighter stands on a space with an icon, the icon shows small beside it. Two spaces with the same icon are adjacent."
-  ],
-  "id": [
-   "Map lebih jelas: garis bekas jalan sekarang ngikutin jalur asli dan hilang setelah 6 detik. Dulu garisnya lurus, jadi bisa dikira ada jalur padahal nggak ada.",
-   "Ketutupan karakter? Tahan M, atau tombol map yang baru, buat lihat seluruh map di baliknya. Kalau tombolnya dipencet sebentar, tetap nyala sampai pencetan berikutnya.",
-   "Naglfar: kalau ada fighter di space yang punya ikon, ikonnya muncul kecil di sampingnya. Dua space dengan ikon yang sama itu adjacent."
   ]
  }
 ]
