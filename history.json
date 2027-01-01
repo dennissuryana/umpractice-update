@@ -1,5 +1,17 @@
 [
  {
+  "build": 202701012207,
+  "size": 5441631,
+  "sha256": "f6e8c3b6aeffb64a82946c93e4d9ee0589209d5b0df9e4620765ec120bce508a",
+  "note": "Card preview is fully readable",
+  "en": [
+   "The large card preview no longer hides behind the card you point at, so you can read all of its text."
+  ],
+  "id": [
+   "Preview kartu besar nggak ketutupan lagi sama kartu yang kamu tunjuk, jadi semua teksnya kebaca."
+  ]
+ },
+ {
   "build": 202701011536,
   "size": 5441401,
   "sha256": "7b90a272222bcecb024efd65e8bc879dd258b64a128aab20250e61b906ecd10e",
@@ -62,24 +74,6 @@
    "Elektra: saat resurrect, tidak boleh ada dua fighter-nya yang warnanya sama. Space dua warna dihitung dua zone, jadi Hand di space merah dan biru menutup merah dan biru untuk yang lain.",
    "Loki: saat membuka kartu dari hand kamu (Laevateinn, Svadilfari's Lure), dia boleh sengaja memilih trick, karena punggung kartunya kelihatan beda. Trick yang kamu buang juga boleh masuk ke discard pile Loki.",
    "Trick Loki di hand kamu sekarang punya bingkai emas dan label LOKI, dan game menjelaskan apa yang terjadi kalau dimainkan, dibuang, atau disimpan.",
-   "Online: semua orang di room harus pakai versi ini, jadi tekan Update dulu sebelum main."
-  ]
- },
- {
-  "build": 202612290021,
-  "size": 5433374,
-  "sha256": "c659a3b022fb485739259c667e67dc4277925954b9e9641039ba9e77b6214abd",
-  "note": "Pandemonium's dangerous paths, vote on map rules, trails stay",
-  "en": [
-   "Pandemonium (Hellboy): the jagged paths now hurt. A fighter that crosses one takes 1 damage, also when it is pushed, at most once per turn. Your fighters take the safe way when their movement allows it, and a red −1 marks the spaces that cost health.",
-   "Vote on the map: when a map has battlefield items, doors, +1 arrows, a conveyor belt or dangerous paths, every player is asked before the match. One yes turns them on. They are only off when everyone says no.",
-   "The trail of a move no longer disappears by itself. It stays until your next action or the next turn.",
-   "Online: everyone in the room needs this version, so press Update before you play."
-  ],
-  "id": [
-   "Pandemonium (Hellboy): jalur bergerigi sekarang melukai. Fighter yang melewatinya kena 1 damage, termasuk kalau didorong, paling banyak sekali per giliran. Fighter kamu otomatis lewat jalan aman kalau movement-nya cukup, dan tanda merah −1 menandai space yang makan health.",
-   "Vote soal map: kalau map punya battlefield item, pintu, panah +1, conveyor belt, atau jalur berbahaya, semua pemain ditanya sebelum match. Satu suara ya sudah cukup untuk menyalakan. Baru mati kalau semua bilang tidak.",
-   "Garis bekas jalan nggak hilang sendiri lagi. Garisnya tetap ada sampai action kamu berikutnya atau giliran berikutnya.",
    "Online: semua orang di room harus pakai versi ini, jadi tekan Update dulu sebelum main."
   ]
  }
