@@ -1,5 +1,17 @@
 [
  {
+  "build": 202701020023,
+  "size": 5442568,
+  "sha256": "35d1e7b33adce8827fc27c6468deb67e713f06e9b5c3c95307b1d7b40956c97c",
+  "note": "Green MOVE mark on the fighter you move",
+  "en": [
+   "Moving: the fighter you are about to move now gets a full green ring, a green glow and a MOVE label, also when a card effect moves it. Other fighters you can pick have a dashed green ring."
+  ],
+  "id": [
+   "Gerak: fighter yang mau kamu gerakkan sekarang dapat lingkaran hijau penuh, cahaya hijau, dan label PINDAH, termasuk kalau gerakannya dari efek kartu. Fighter lain yang bisa dipilih dapat lingkaran hijau putus-putus."
+  ]
+ },
+ {
   "build": 202701020001,
   "size": 5442349,
   "sha256": "a53b1b7af80dd9ef56a45e0fc0e54594de5d20189fc6c4611fb17f81a561d599",
@@ -55,24 +67,6 @@
    "Efek ongoing sekarang gampang kelihatan. Di 1v1, daftar \"Aktif\" di atas battle log menampilkan semua kartu dan efek ongoing kedua pemain: efeknya apa dan kapan berakhir. Klik untuk lihat kartunya besar.",
    "Efek yang cuma berlaku satu giliran juga masuk daftar, misalnya nggak bisa keluar dari space, nggak bisa ambil kartu, dan bonus attack.",
    "Untuk 3 atau 4 pemain, tampil sebagai label di samping tiap hero. Klik untuk baca."
-  ]
- },
- {
-  "build": 202701010422,
-  "size": 5437535,
-  "sha256": "246db43d3aeef0f53251e7ecbf8f45c340f213e6352c0d49cb34c2d2ce11e87e",
-  "note": "Much stronger top bot",
-  "en": [
-   "Supreme Global Elite is much stronger: it now plans your answers and its own next moves, several choices ahead. It takes a little longer to think, up to about 3 seconds per choice.",
-   "That bot no longer wastes cards on pointless boosts. It boosts a move only when it needs the extra distance.",
-   "It still never looks at your hand.",
-   "Attacking a neighbor of another color: the line between the two spaces lights up, with a short explanation."
-  ],
-  "id": [
-   "Supreme Global Elite jauh lebih kuat: sekarang dia memperhitungkan balasanmu dan langkah dia berikutnya, beberapa pilihan ke depan. Mikirnya sedikit lebih lama, sampai sekitar 3 detik per pilihan.",
-   "Bot itu nggak buang kartu lagi buat boost yang nggak perlu. Dia boost gerakan cuma kalau memang butuh jarak tambahan.",
-   "Dia tetap nggak pernah ngintip hand kamu.",
-   "Menyerang tetangga yang beda warna: garis di antara kedua space menyala, plus penjelasan singkat."
   ]
  }
 ]
