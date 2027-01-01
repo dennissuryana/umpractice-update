@@ -1,5 +1,21 @@
 [
  {
+  "build": 202701020001,
+  "size": 5442349,
+  "sha256": "a53b1b7af80dd9ef56a45e0fc0e54594de5d20189fc6c4611fb17f81a561d599",
+  "note": "Clear target mark, Loki tricks visible",
+  "en": [
+   "Attack: the enemy you clicked now gets a full red ring, a red glow and a TARGET label.",
+   "Loki: a gold label next to the opponent's hand shows how many of his tricks they hold. Click it to see which ones.",
+   "Loki: the battle log now says where a returned trick went: hand, deck or discard pile."
+  ],
+  "id": [
+   "Attack: musuh yang kamu klik sekarang dapat lingkaran merah penuh, cahaya merah, dan label TARGET.",
+   "Loki: label emas di samping hand lawan menunjukkan berapa trick-mu yang dia pegang. Klik untuk lihat yang mana saja.",
+   "Loki: battle log sekarang menulis ke mana trick yang kembali: hand, deck, atau discard pile."
+  ]
+ },
+ {
   "build": 202701012207,
   "size": 5441631,
   "sha256": "f6e8c3b6aeffb64a82946c93e4d9ee0589209d5b0df9e4620765ec120bce508a",
@@ -57,24 +73,6 @@
    "Bot itu nggak buang kartu lagi buat boost yang nggak perlu. Dia boost gerakan cuma kalau memang butuh jarak tambahan.",
    "Dia tetap nggak pernah ngintip hand kamu.",
    "Menyerang tetangga yang beda warna: garis di antara kedua space menyala, plus penjelasan singkat."
-  ]
- },
- {
-  "build": 202612311341,
-  "size": 5434845,
-  "sha256": "bad750a2517b5f2ae1aac908515b46d7b98922e92d37db33187d9cc4cc6d0772",
-  "note": "Elektra's zones, Loki's tricks",
-  "en": [
-   "Elektra: when she resurrects, no two of her fighters may share a color any more. A space with two colors counts as both zones, so a Hand on a red and blue space keeps the others out of red and blue.",
-   "Loki: when he reveals a card from your hand (Laevateinn, Svadilfari's Lure), he may pick a trick on purpose, because he can tell it by its back. A trick you discard may also go to his discard pile.",
-   "Loki's tricks in your hand now have a gold frame and a LOKI label, and the game explains what happens when you play, discard or keep one.",
-   "Online: everyone in the room needs this version, so press Update before you play."
-  ],
-  "id": [
-   "Elektra: saat resurrect, tidak boleh ada dua fighter-nya yang warnanya sama. Space dua warna dihitung dua zone, jadi Hand di space merah dan biru menutup merah dan biru untuk yang lain.",
-   "Loki: saat membuka kartu dari hand kamu (Laevateinn, Svadilfari's Lure), dia boleh sengaja memilih trick, karena punggung kartunya kelihatan beda. Trick yang kamu buang juga boleh masuk ke discard pile Loki.",
-   "Trick Loki di hand kamu sekarang punya bingkai emas dan label LOKI, dan game menjelaskan apa yang terjadi kalau dimainkan, dibuang, atau disimpan.",
-   "Online: semua orang di room harus pakai versi ini, jadi tekan Update dulu sebelum main."
   ]
  }
 ]
