@@ -1,5 +1,21 @@
 [
  {
+  "build": 202701020140,
+  "size": 5442770,
+  "sha256": "c5cbdf3ba3d1c2af0aae7d7dea0e2dca82a76f6e2be65115e713fec56676b6c0",
+  "note": "No mirror heroes online, random stays hidden",
+  "en": [
+   "Online 1v1: two players can't have the same hero anymore. The hero your friend picked is greyed out for you.",
+   "Online 1v1: Random now stays hidden and is picked when the match starts, never the same hero as the other player.",
+   "Both players need this version to play online together."
+  ],
+  "id": [
+   "1v1 online: dua pemain nggak bisa pakai hero yang sama lagi. Hero yang dipilih temanmu jadi abu-abu.",
+   "1v1 online: hero Acak sekarang tetap rahasia dan baru dipilih saat match dimulai, dan nggak pernah sama dengan hero lawan.",
+   "Kedua pemain harus pakai versi ini untuk main online bareng."
+  ]
+ },
+ {
   "build": 202701020023,
   "size": 5442568,
   "sha256": "35d1e7b33adce8827fc27c6468deb67e713f06e9b5c3c95307b1d7b40956c97c",
@@ -51,22 +67,6 @@
   "id": [
    "Bot sekarang menyimpan kartu heal sampai memang dibutuhkan. Hellboy nggak lagi buang dua Pancakes! di giliran 1 saat health penuh, dan 15 hero lain yang punya scheme heal ikut aturan yang sama.",
    "Battle log: garis bawah nama kartu sekarang sesuai warna pemilik kartunya."
-  ]
- },
- {
-  "build": 202701011402,
-  "size": 5440849,
-  "sha256": "562ff28657612d8ee3cc2f247fd8dc3161100b18977d5f623fcd7a53b40287cc",
-  "note": "Ongoing effects are always visible",
-  "en": [
-   "Ongoing effects are now easy to see. In a 1v1, an \"In play\" list above the battle log shows every ongoing card and effect of both players: what it does and when it ends. Click one to see the card large.",
-   "Effects that last one turn are listed too, such as \"can't leave its space\", \"can't draw cards\" and attack bonuses.",
-   "With 3 or 4 players they are labels next to each hero. Click one to read it."
-  ],
-  "id": [
-   "Efek ongoing sekarang gampang kelihatan. Di 1v1, daftar \"Aktif\" di atas battle log menampilkan semua kartu dan efek ongoing kedua pemain: efeknya apa dan kapan berakhir. Klik untuk lihat kartunya besar.",
-   "Efek yang cuma berlaku satu giliran juga masuk daftar, misalnya nggak bisa keluar dari space, nggak bisa ambil kartu, dan bonus attack.",
-   "Untuk 3 atau 4 pemain, tampil sebagai label di samping tiap hero. Klik untuk baca."
   ]
  }
 ]
