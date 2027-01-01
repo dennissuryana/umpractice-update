@@ -1,5 +1,19 @@
 [
  {
+  "build": 202701020155,
+  "size": 5446487,
+  "sha256": "f4317babaeceb6e54dede56de821ad09f92d778681516cb053893eed59e5c92f",
+  "note": "Clean hero ability texts",
+  "en": [
+   "Hero ability screens: website credits and links are gone, every named part has its own heading, and the remaining rule notes are short and clear.",
+   "Those rule notes are now translated to Indonesian too, and so are six of Geralt's gear cards that were partly in English."
+  ],
+  "id": [
+   "Layar ability hero: kredit dan link website sudah dihapus, tiap bagian punya judul sendiri, dan catatan aturannya jadi singkat dan jelas.",
+   "Catatan aturan itu sekarang juga berbahasa Indonesia, begitu juga enam kartu gear Geralt yang tadinya masih campur bahasa Inggris."
+  ]
+ },
+ {
   "build": 202701020140,
   "size": 5442770,
   "sha256": "c5cbdf3ba3d1c2af0aae7d7dea0e2dca82a76f6e2be65115e713fec56676b6c0",
@@ -53,20 +67,6 @@
   ],
   "id": [
    "Preview kartu besar nggak ketutupan lagi sama kartu yang kamu tunjuk, jadi semua teksnya kebaca."
-  ]
- },
- {
-  "build": 202701011536,
-  "size": 5441401,
-  "sha256": "7b90a272222bcecb024efd65e8bc879dd258b64a128aab20250e61b906ecd10e",
-  "note": "Bots save their healing cards",
-  "en": [
-   "Bots save healing for when it is needed. Hellboy no longer throws away both Pancakes! on turn 1 at full health, and 15 other heroes with healing schemes follow the same idea.",
-   "Battle log: a card name is now underlined in the color of the player who owns the card."
-  ],
-  "id": [
-   "Bot sekarang menyimpan kartu heal sampai memang dibutuhkan. Hellboy nggak lagi buang dua Pancakes! di giliran 1 saat health penuh, dan 15 hero lain yang punya scheme heal ikut aturan yang sama.",
-   "Battle log: garis bawah nama kartu sekarang sesuai warna pemilik kartunya."
   ]
  }
 ]
