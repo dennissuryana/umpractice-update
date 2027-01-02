@@ -1,5 +1,17 @@
 [
  {
+  "build": 202701021757,
+  "size": 5446617,
+  "sha256": "d955599597e75549f8dbce0cb32f39d6f4ea7decaee7550b8f3396f081c0988a",
+  "note": "Top menu is never cut off",
+  "en": [
+   "The menu at the top is never cut off anymore: Online match, Offline practice, Heroes, Match log and Guide stay fully readable on the Heroes page and after you create a room."
+  ],
+  "id": [
+   "Menu di atas tidak terpotong lagi: Match online, Latihan offline, Hero, Log match, dan Panduan tetap terbaca penuh di halaman Hero dan setelah kamu membuat room."
+  ]
+ },
+ {
   "build": 202701020155,
   "size": 5446487,
   "sha256": "f4317babaeceb6e54dede56de821ad09f92d778681516cb053893eed59e5c92f",
@@ -55,18 +67,6 @@
    "Attack: musuh yang kamu klik sekarang dapat lingkaran merah penuh, cahaya merah, dan label TARGET.",
    "Loki: label emas di samping hand lawan menunjukkan berapa trick-mu yang dia pegang. Klik untuk lihat yang mana saja.",
    "Loki: battle log sekarang menulis ke mana trick yang kembali: hand, deck, atau discard pile."
-  ]
- },
- {
-  "build": 202701012207,
-  "size": 5441631,
-  "sha256": "f6e8c3b6aeffb64a82946c93e4d9ee0589209d5b0df9e4620765ec120bce508a",
-  "note": "Card preview is fully readable",
-  "en": [
-   "The large card preview no longer hides behind the card you point at, so you can read all of its text."
-  ],
-  "id": [
-   "Preview kartu besar nggak ketutupan lagi sama kartu yang kamu tunjuk, jadi semua teksnya kebaca."
   ]
  }
 ]
